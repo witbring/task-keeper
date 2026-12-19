@@ -6,9 +6,9 @@ description: 사용자의 버그 리포트, 기능 요청, 개선 요청을 GitH
 ## Goal
 사용자의 요청을 분석해 적절한 GitHub Issue 제목, 본문, 라벨을 작성
 ## Instruction
-1. 요청을 `bug`, `feature`, `improve` 중 하나로 분류
-2. `resources/issue-templates.md`에서 해당 유형의 템플릿을 읽기
-3. 사용자가 제공하지 앟는 필드는 `TODO: 추가 정보 필요`로 표시
+1. 요청을 `bug`, `feature`, `improvement` 중 하나로 분류
+2. `resources/issue_templates.md`에서 해당 유형의 템플릿을 읽기
+3. 사용자가 제공하지 않는 필드는 `TODO: 추가 정보 필요`로 표시
 4. 라벨 후보를 제안하고 `gh label list`로 저장소에 존재하는지 확인
 5. Issue 제목, 본문, 라벨을 사용자에게 보여주고 승인 받기
 6. 승인 후 `gh issue create --title "<제목>" --body "<본문>" --label "<라벨1>,<라벨2>"`을 실행

@@ -1,6 +1,6 @@
 ---
 name: git-commit
-description: Git 변경 사항을 분석해 Conventional Commits 형식의 한국어 커밋 메시지를 자것앟고, 사용자가 승인하면 커밋해. "커밋해줘", "커밋 메시지 작성", "변경 사항 커밋" 요청에 사용
+description: Git 변경 사항을 분석해 Conventional Commits 형식의 한국어 커밋 메시지를 작성하고, 사용자가 승인하면 커밋해. "커밋해줘", "커밋 메시지 작성", "변경 사항 커밋" 요청에 사용
 ---
 # Git Commit Skill
 ## Goal
@@ -9,7 +9,7 @@ description: Git 변경 사항을 분석해 Conventional Commits 형식의 한�
 - feat: 새로운 기능
 - fix: 버그 수정
 - docs: 문서 변경
-- style: 포매팅, 공배가 등 의미 없는 스타일 변경
+- style: 포매팅, 공백 등 의미 없는 스타일 변경
 - refactor: 동작을 바꾸지 않는 구조 개선
 - perf: 성능 개선
 - test: 테스트 추가 또는 수정
